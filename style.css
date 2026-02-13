@@ -1,0 +1,223 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Nunito", sans-serif;
+  overflow: hidden;
+  text-align: center;
+}
+
+.container {
+  position: relative;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 400px;
+  min-height: 550px;
+  display: flex;
+  flex-direction: column;
+  border: 4px solid #fff;
+}
+
+h1 {
+  font-family: "Dancing Script", cursive;
+  color: #d63384;
+  font-size: 2.2rem;
+  margin: 10px 0;
+}
+
+.btn-container {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  min-height: 50px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  font-family: "Nunito";
+  font-size: 1rem;
+  z-index: 100;
+}
+
+.btn-yes {
+  background: #ff4757;
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 71, 87, 0.4);
+  transition: transform 0.2s;
+}
+.btn-yes:hover {
+  transform: scale(1.1);
+}
+
+.btn-no {
+  background: #f1f2f6;
+  color: #333;
+  position: relative;
+  transition: all 0.5s ease;
+}
+
+/* --- GIFT 1: FLOWERS --- */
+.flower-area {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flower-img {
+  width: 180px;
+  border-radius: 15px;
+}
+.quote-bubble {
+  position: absolute;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 15px;
+  font-size: 0.7rem;
+  color: #ff4d6d;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.05);
+  max-width: 100px;
+  font-weight: bold;
+  z-index: 10;
+}
+.b1 {
+  top: 0;
+  left: -10px;
+  transform: rotate(-5deg);
+}
+.b2 {
+  top: 20px;
+  right: -10px;
+  transform: rotate(5deg);
+}
+.b3 {
+  bottom: 20px;
+  left: -10px;
+}
+.b4 {
+  bottom: 0;
+  right: -10px;
+}
+
+/* --- GIFT 2: LETTER --- */
+.letter-paper {
+  background: #fff;
+  background-image: radial-gradient(#f3ddf3 1px, transparent 1px);
+  background-size: 20px 20px;
+  padding: 30px;
+  border-radius: 15px;
+  font-family: "Indie Flower", cursive;
+  font-size: 1.25rem;
+  text-align: left;
+  line-height: 1.8;
+  color: #444;
+  width: 100%;
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+}
+
+.letter-paper::-webkit-scrollbar {
+  width: 6px;
+}
+.letter-paper::-webkit-scrollbar-thumb {
+  background: #ff4757;
+  border-radius: 10px;
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 10px;
+}
+.gift-grid .gift-card:nth-child(3) {
+  grid-column: span 2;
+}
+.gift-card {
+  background: white;
+  border: 2px dashed #ff4757;
+  border-radius: 15px;
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.gift-card:hover {
+  background: #fff0f5;
+}
+
+.hidden {
+  display: none !important;
+}
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.floating-img {
+  width: 130px;
+  margin-bottom: 10px;
+}
+.heart {
+  position: fixed;
+  top: -10%;
+  color: #ff4757;
+  animation: fall linear forwards;
+  z-index: 999;
+}
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+.back-btn {
+  background: transparent;
+  color: #d63384;
+  border: 1px solid #d63384;
+  margin-top: 20px;
+  margin-bottom: 5px;
+  width: 100px;
+}
+
+/* Personal Photo Style */
+.personal-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ff4757;
+  margin-bottom: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.photo-caption {
+  font-family: "Indie Flower", cursive;
+  font-size: 1.1rem;
+  color: #d63384;
+  margin-bottom: 15px;
+}

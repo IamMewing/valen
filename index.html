@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Be My Valentine?</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&family=Indie+Flower&display=swap"
+      rel="stylesheet"
+    />
+
+    <style></style>
+  </head>
+  <body>
+    <audio id="bg-music" loop>
+      <source src="iraaday.mp3" type="audio/mpeg" />
+    </audio>
+
+    <div class="container">
+      <div id="page-ask" class="fade-in">
+        <img
+          src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Face%20with%20Hearts.png"
+          class="floating-img"
+        />
+        <h1>Hey Gorgeous,</h1>
+        <p>I have a question...</p>
+        <h2 style="color: #ff4757">Will you be my Valentine?</h2>
+
+        <div class="btn-container">
+          <button class="btn btn-yes" onclick="handleYes()">YES! ❤️</button>
+          <button
+            class="btn btn-no"
+            id="no-btn"
+            onmouseover="moveButton()"
+            onclick="moveButton()"
+          >
+            No
+          </button>
+        </div>
+      </div>
+
+      <div id="page-menu" class="hidden fade-in">
+        <h1>Yay! ❤️</h1>
+        <img
+          src="WhatsApp Image 2026-02-13 at 11.00.51 AM.jpeg"
+          class="personal-photo"
+          alt="Us"
+        />
+        <div class="photo-caption">Every moment with you is my favorite...</div>
+        <p>I made some gifts for you...</p>
+
+        <div class="gift-grid">
+          <div class="gift-card" onclick="showGift(1)">
+            <div>🌹</div>
+            <span>Flowers</span>
+          </div>
+          <div class="gift-card" onclick="showGift(2)">
+            <div>💌</div>
+            <span>Letter</span>
+          </div>
+          <div class="gift-card" onclick="showGift(3)">
+            <div>🎵</div>
+            <span>Our Song</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="gift-1" class="hidden fade-in">
+        <h2>For You 🌹</h2>
+        <div class="flower-area">
+          <img
+            src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            class="flower-img"
+            alt="Rose Bouquet"
+          />
+          <div class="quote-bubble b1">
+            I will always love you no matter what
+          </div>
+          <div class="quote-bubble b2">You will forever be my only option</div>
+          <div class="quote-bubble b3">You are the best part of my life</div>
+          <div class="quote-bubble b4">I can't imagine life without you</div>
+        </div>
+        <button class="btn back-btn" onclick="goHome()">Back</button>
+      </div>
+
+      <div id="gift-2" class="hidden fade-in">
+        <h1>My Heart 📝</h1>
+        <div class="letter-paper">
+          <p>
+            <strong style="color: #ff4757; font-size: 1.5rem"
+              >To the love of my life,</strong
+            >
+            ✨
+          </p>
+          <p>
+            Hey diya, I don’t know when you’ll read this.. maybe slowly, maybe
+            in between things, maybe with a small smile, maybe with a pause.
+            That’s okay. Read it in your own way.
+          </p>
+
+          <p>
+            I just wanted to say this once.. <em>calmly, without noise.</em> A
+            lot of good things have happened in my life diya. Moments,
+            achievements, people, lessons. But if I’m being honest with you
+            <strong
+              >you are the best thing that found its way into my days.</strong
+            >🌟
+          </p>
+
+          <p>
+            Not suddenly. Just.. <strong>quietly</strong>. Somewhere between our
+            conversations, awkward silences, our back paining long rides, random
+            laughs, and moments we didn’t plan,
+            <span
+              style="background: #fff0f5; border-radius: 5px; padding: 0 5px"
+              >you became important diya.</span
+            >
+            It wasn't because I tried to make it so, but it happend naturally.🌿
+          </p>
+
+          <p>
+            I don’t love you because everything is easy diya. I love you because
+            even when things are complicated,
+            <strong>you still feel familiar to me.</strong> Like home doesn’t
+            always have to be perfect, it just has to feel safe. ❤️
+          </p>
+
+          <p>
+            I know life isn’t simple for us. Our Dreams, responsibilities,
+            fears, timing.. they all matter. And I’m not writing this to change
+            anything, demand you anything, or make you feel heavy. I just want
+            you to know this truth of mine:
+          </p>
+
+          <p style="text-align: center; font-weight: bold; color: #d63384">
+            "If life ever brings us together in the future, I know I’d be the
+            luckiest person diya." 💍
+          </p>
+
+          <p>
+            Because loving you is not something I’d ever take lightly. And if
+            that day never comes, this still remains true,
+            <strong
+              >having you in my life already made me richer in ways I didn’t
+              expect diya.</strong
+            >
+            💎
+          </p>
+
+          <p>
+            I don’t make promises about the future. But I do know who I am. And
+            if you ever walk beside me..
+            <strong>you’ll never walk alone diya.</strong> You’ll always have
+            me, who stands with you, looks out for you, and always caring you.💕
+          </p>
+
+          <p>
+            This isn’t a question or an expectation. It’s simply my honesty..
+            placed here. No matter where life takes us, a part of my story will
+            always <strong>smile</strong> when it thinks of you. 😊
+          </p>
+
+          <p style="font-size: 1.4rem; color: #ff4757; text-align: center">
+            Happy Valentine’s Day. Just… be you. That’s always been enough. 🌹
+          </p>
+
+          <br />
+          <p style="text-align: right; font-weight: bold; font-size: 1.3rem">
+            — Teja Always, Forever. ❤️
+          </p>
+        </div>
+        <button class="btn back-btn" onclick="goHome()">Back</button>
+      </div>
+
+      <div id="gift-3" class="hidden fade-in">
+        <h1>Our Song 🎶</h1>
+        <p>tap to listen!</p>
+        <div
+          style="
+            padding: 10px;
+            border-radius: 15px;
+            background: white;
+            margin: 0 auto;
+            width: 180px;
+          "
+        >
+          <a href="https://www.youtube.com/watch?v=2vKMY75kvjI" target="_blank">
+            <img
+              src="youtube-song.png"
+              alt="Heeriye QR"
+              style="width: 100%; display: block"
+            />
+          </a>
+        </div>
+        <p><small>Make sure to wear headphones💖</small></p>
+        <button class="btn back-btn" onclick="goHome()">Back</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
